@@ -1,0 +1,14 @@
+C:\Users\Rustam\Desktop\NonOverlappingRoutes\NonOverlappingRoutes\bin\Debug\net8.0\NonOverlappingRoutes.exe
+C:\Users\Rustam\Desktop\NonOverlappingRoutes\NonOverlappingRoutes\bin\Debug\net8.0\NonOverlappingRoutes.deps.json
+C:\Users\Rustam\Desktop\NonOverlappingRoutes\NonOverlappingRoutes\bin\Debug\net8.0\NonOverlappingRoutes.runtimeconfig.json
+C:\Users\Rustam\Desktop\NonOverlappingRoutes\NonOverlappingRoutes\bin\Debug\net8.0\NonOverlappingRoutes.dll
+C:\Users\Rustam\Desktop\NonOverlappingRoutes\NonOverlappingRoutes\bin\Debug\net8.0\NonOverlappingRoutes.pdb
+C:\Users\Rustam\Desktop\NonOverlappingRoutes\NonOverlappingRoutes\obj\Debug\net8.0\NonOverlappingRoutes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rustam\Desktop\NonOverlappingRoutes\NonOverlappingRoutes\obj\Debug\net8.0\NonOverlappingRoutes.AssemblyInfoInputs.cache
+C:\Users\Rustam\Desktop\NonOverlappingRoutes\NonOverlappingRoutes\obj\Debug\net8.0\NonOverlappingRoutes.AssemblyInfo.cs
+C:\Users\Rustam\Desktop\NonOverlappingRoutes\NonOverlappingRoutes\obj\Debug\net8.0\NonOverlappingRoutes.csproj.CoreCompileInputs.cache
+C:\Users\Rustam\Desktop\NonOverlappingRoutes\NonOverlappingRoutes\obj\Debug\net8.0\NonOverlappingRoutes.dll
+C:\Users\Rustam\Desktop\NonOverlappingRoutes\NonOverlappingRoutes\obj\Debug\net8.0\refint\NonOverlappingRoutes.dll
+C:\Users\Rustam\Desktop\NonOverlappingRoutes\NonOverlappingRoutes\obj\Debug\net8.0\NonOverlappingRoutes.pdb
+C:\Users\Rustam\Desktop\NonOverlappingRoutes\NonOverlappingRoutes\obj\Debug\net8.0\NonOverlappingRoutes.genruntimeconfig.cache
+C:\Users\Rustam\Desktop\NonOverlappingRoutes\NonOverlappingRoutes\obj\Debug\net8.0\ref\NonOverlappingRoutes.dll
